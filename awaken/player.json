@@ -48,29 +48,7 @@
       "percentile": 0.7863688755764323
     }
   ],
-  "events": [
-    {
-      "kind": "overall",
-      "subject": "Overall rank",
-      "from": "S",
-      "to": "A",
-      "at": "2026-11-22T22:25:39.656Z"
-    },
-    {
-      "kind": "stat",
-      "subject": "STR",
-      "from": "SS",
-      "to": "S",
-      "at": "2026-11-22T22:25:39.656Z"
-    },
-    {
-      "kind": "stat",
-      "subject": "AGI",
-      "from": "SS",
-      "to": "S",
-      "at": "2026-11-22T22:25:39.656Z"
-    }
-  ],
+  "events": [],
   "achievements": [
     {
       "id": "pull-shark",
@@ -165,7 +143,7 @@
     {
       "id": "diligent",
       "tier": 2,
-      "value": 264
+      "value": 259
     },
     {
       "id": "daily-grinder",
@@ -180,7 +158,7 @@
     {
       "id": "quest-hunter",
       "tier": 1,
-      "value": 118
+      "value": 119
     },
     {
       "id": "boss-slayer",
@@ -200,6 +178,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-11-29",
+        "cleared": 1,
+        "total": 3
+      },
       {
         "date": "2026-11-28",
         "cleared": 3,
@@ -467,9 +450,9 @@
       }
     ],
     "perfectDays": 17,
-    "run": 1,
+    "run": 0,
     "bestRun": 3,
-    "questsDone": 118,
+    "questsDone": 119,
     "bosses": [
       "2026-11-23",
       "2026-11-16",
@@ -493,5 +476,5 @@
       "star"
     ]
   },
-  "syncedAt": "2026-11-28T22:44:29.821Z"
+  "syncedAt": "2026-11-29T23:05:25.276Z"
 }
