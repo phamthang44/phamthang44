@@ -2,7 +2,7 @@
   "login": "phamthang44",
   "level": 12,
   "overall": "A",
-  "overallPercentile": 0.9351440484749474,
+  "overallPercentile": 0.9342273616761325,
   "layout": "default",
   "class": {
     "name": "Blade Master",
@@ -31,9 +31,9 @@
     },
     {
       "code": "VIT",
-      "value": 15,
-      "rank": "SS",
-      "percentile": 0.9812036646741934
+      "value": 14,
+      "rank": "S",
+      "percentile": 0.9762310688639344
     },
     {
       "code": "LUK",
@@ -48,7 +48,15 @@
       "percentile": 0.7863688755764323
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "kind": "stat",
+      "subject": "VIT",
+      "from": "SS",
+      "to": "S",
+      "at": "2026-12-01T07:41:03.204Z"
+    }
+  ],
   "achievements": [
     {
       "id": "pull-shark",
@@ -143,7 +151,7 @@
     {
       "id": "diligent",
       "tier": 2,
-      "value": 259
+      "value": 261
     },
     {
       "id": "daily-grinder",
@@ -158,7 +166,7 @@
     {
       "id": "quest-hunter",
       "tier": 1,
-      "value": 119
+      "value": 121
     },
     {
       "id": "boss-slayer",
@@ -178,6 +186,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-11-30",
+        "cleared": 2,
+        "total": 3
+      },
       {
         "date": "2026-11-29",
         "cleared": 1,
@@ -452,7 +465,7 @@
     "perfectDays": 17,
     "run": 0,
     "bestRun": 3,
-    "questsDone": 119,
+    "questsDone": 121,
     "bosses": [
       "2026-11-23",
       "2026-11-16",
@@ -476,5 +489,5 @@
       "star"
     ]
   },
-  "syncedAt": "2026-11-29T23:05:25.276Z"
+  "syncedAt": "2026-12-01T07:41:03.204Z"
 }
