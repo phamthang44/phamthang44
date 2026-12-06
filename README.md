@@ -84,7 +84,7 @@ I'm an **Agentic AI Engineer**. I design workflows where AI agents plan, build, 
 
 <p align="center">
 <img src="awaken/oracle-dark.svg" width="49%" alt="phamthang44: oracle scroll">
-<img src="awaken/daily-dark.svg" width="49%" alt="phamthang44: daily quest">
+<img src="awaken/daily-dark.svg" width="49%" alt="phamthang44: penalty zone">
 </p>
 
 <p align="center">
