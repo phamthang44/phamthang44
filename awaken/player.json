@@ -2,7 +2,7 @@
   "login": "phamthang44",
   "level": 12,
   "overall": "A",
-  "overallPercentile": 0.9342273616761325,
+  "overallPercentile": 0.9332069898252143,
   "layout": "default",
   "class": {
     "name": "Blade Master",
@@ -31,9 +31,9 @@
     },
     {
       "code": "VIT",
-      "value": 14,
+      "value": 13,
       "rank": "S",
-      "percentile": 0.9762310688639344
+      "percentile": 0.9697425344997549
     },
     {
       "code": "LUK",
@@ -151,7 +151,7 @@
     {
       "id": "diligent",
       "tier": 2,
-      "value": 260
+      "value": 261
     },
     {
       "id": "daily-grinder",
@@ -166,7 +166,7 @@
     {
       "id": "quest-hunter",
       "tier": 1,
-      "value": 130
+      "value": 132
     },
     {
       "id": "boss-slayer",
@@ -176,7 +176,7 @@
     {
       "id": "escape-artist",
       "tier": 0,
-      "value": 0
+      "value": 1
     },
     {
       "id": "collector",
@@ -186,6 +186,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-07",
+        "cleared": 2,
+        "total": 3
+      },
       {
         "date": "2026-12-06",
         "cleared": 0,
@@ -480,17 +485,12 @@
         "date": "2026-10-08",
         "cleared": 3,
         "total": 3
-      },
-      {
-        "date": "2026-10-07",
-        "cleared": 2,
-        "total": 3
       }
     ],
     "perfectDays": 18,
     "run": 0,
     "bestRun": 3,
-    "questsDone": 130,
+    "questsDone": 132,
     "bosses": [
       "2026-11-30",
       "2026-11-23",
@@ -502,7 +502,7 @@
       "2026-10-12",
       "2026-10-05"
     ],
-    "escapes": 0,
+    "escapes": 1,
     "kinds": [
       "contribute",
       "mp",
@@ -515,5 +515,5 @@
       "star"
     ]
   },
-  "syncedAt": "2026-12-06T23:16:31.726Z"
+  "syncedAt": "2026-12-08T05:39:38.668Z"
 }
