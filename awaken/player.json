@@ -48,7 +48,15 @@
       "percentile": 0.7863688755764323
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "kind": "achievement",
+      "subject": "boss-slayer",
+      "from": "1",
+      "to": "2",
+      "at": "2026-12-11T08:29:37.940Z"
+    }
+  ],
   "achievements": [
     {
       "id": "pull-shark",
@@ -143,7 +151,7 @@
     {
       "id": "diligent",
       "tier": 2,
-      "value": 263
+      "value": 264
     },
     {
       "id": "daily-grinder",
@@ -158,12 +166,12 @@
     {
       "id": "quest-hunter",
       "tier": 1,
-      "value": 136
+      "value": 138
     },
     {
       "id": "boss-slayer",
-      "tier": 1,
-      "value": 9
+      "tier": 2,
+      "value": 10
     },
     {
       "id": "escape-artist",
@@ -178,6 +186,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-10",
+        "cleared": 2,
+        "total": 3
+      },
       {
         "date": "2026-12-09",
         "cleared": 2,
@@ -472,18 +485,14 @@
         "date": "2026-10-11",
         "cleared": 2,
         "total": 3
-      },
-      {
-        "date": "2026-10-10",
-        "cleared": 3,
-        "total": 3
       }
     ],
     "perfectDays": 18,
     "run": 0,
     "bestRun": 3,
-    "questsDone": 136,
+    "questsDone": 138,
     "bosses": [
+      "2026-12-07",
       "2026-11-30",
       "2026-11-23",
       "2026-11-16",
@@ -507,5 +516,5 @@
       "star"
     ]
   },
-  "syncedAt": "2026-12-10T06:47:02.895Z"
+  "syncedAt": "2026-12-11T08:29:37.940Z"
 }
