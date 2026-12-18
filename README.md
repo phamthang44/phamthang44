@@ -44,19 +44,21 @@ I split the work across **Claude Code** and **Codex** agents. Each has a role in
 
 </details>
 
-## Products I’ve shipped
+## Products and concepts
 
 <p align="center">
-  <a href="https://guicau.bythang.com"><img src="assets/cards/guicau.png" width="364" alt="Gửi Cậu · Turn photos and notes into a shareable 3D birthday garden"></a>
-  <a href="https://onemoretime.bythang.com"><img src="assets/cards/onemoretime.png" width="364" alt="One More Time · Scroll through four seasons of memories"></a>
+  <a href="https://guicau.bythang.com"><picture><source media="(max-width: 650px)" srcset="assets/cards/guicau-small.webp"><img src="assets/cards/guicau.webp" width="728" alt="Gửi Cậu · A birthday film and a letter in a 3D garden"></picture></a>
 </p>
+
 <p align="center">
-  <a href="https://pickverge.com"><img src="assets/cards/pickverge.png" width="364" alt="Pickverge · Reviews of AI and developer tools"></a>
-  <a href="https://www.thedelayedsignal.fun"><img src="assets/cards/delayedsignal.png" width="364" alt="The Delayed Signal · A Next.js frontend for an editorial blog"></a>
+  <a href="https://onemoretime.bythang.com"><picture><source media="(max-width: 650px)" srcset="assets/cards/onemoretime-small.webp"><img src="assets/cards/onemoretime.webp" width="728" alt="One More Time · A 3D journey through four seasons ending with a tear-off calendar"></picture></a>
 </p>
+
 <p align="center">
-  <a href="https://tamsilk.bythang.com"><img src="assets/cards/tamsilk.png" width="364" alt="TẰM · A silk brand storefront concept"></a>
-  <a href="https://hienspa.bythang.com"><img src="assets/cards/hienspa.png" width="364" alt="Hiên · A spa website concept with a booking flow"></a>
+  <a href="https://pickverge.com"><img src="assets/cards/pickverge.webp" width="362" alt="Pickverge · Hands-on AI tool tests, including a browser drum machine"></a>
+  <a href="https://www.thedelayedsignal.fun"><img src="assets/cards/delayedsignal.webp" width="362" alt="The Delayed Signal · Project notes in English and Vietnamese, featuring Piano Postcard"></a>
+  <a href="https://tamsilk.bythang.com"><img src="assets/cards/tamsilk.webp" width="362" alt="TẰM · Silk storefront concept showing how silk is dyed with indigo"></a>
+  <a href="https://hienspa.bythang.com"><img src="assets/cards/hienspa.webp" width="362" alt="Hiên · Spa booking concept featuring herbal treatments"></a>
 </p>
 
 <details>
