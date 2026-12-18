@@ -1,50 +1,76 @@
 <p align="center">
-  <a href="https://bythang.com"><img src="assets/header.svg" width="100%" alt="Phạm Đức Thắng — Agentic AI Engineer"></a>
+  <a href="https://bythang.com"><picture><source media="(max-width: 650px)" srcset="assets/header-small.png"><img src="assets/header.png" width="100%" alt="Phạm Đức Thắng · Agentic AI Engineer · Vietnam"></picture></a>
 </p>
 
 <p align="center">
-  <a href="https://bythang.com"><img src="https://img.shields.io/badge/Portfolio-bythang.com-f08a5d?style=flat-square&labelColor=0f141d" alt="Portfolio"></a>
-  <a href="https://linkedin.com/in/th%E1%BA%AFng-ph%E1%BA%A1m-aa6377311/"><img src="https://img.shields.io/badge/LinkedIn-connect-0A66C2?style=flat-square&logo=linkedin&labelColor=0f141d" alt="LinkedIn"></a>
-  <a href="https://x.com/BeeTwins44"><img src="https://img.shields.io/badge/X-@BeeTwins44-e2e8f0?style=flat-square&logo=x&labelColor=0f141d" alt="X"></a>
-  <a href="https://discord.gg/7SHKT5kyG"><img src="https://img.shields.io/badge/Discord-join-5865F2?style=flat-square&logo=discord&logoColor=white&labelColor=0f141d" alt="Discord"></a>
+  <a href="https://bythang.com"><strong>bythang.com</strong></a> &nbsp; · &nbsp;
+  <a href="https://linkedin.com/in/th%E1%BA%AFng-ph%E1%BA%A1m-aa6377311/">LinkedIn</a> &nbsp; · &nbsp;
+  <a href="https://x.com/BeeTwins44">X</a> &nbsp; · &nbsp;
+  <a href="https://discord.gg/7SHKT5kyG">Discord</a>
 </p>
 
-### About
+I build full-stack products and design **AI agent workflows** to plan, code, review and ship them.
 
-I'm an **Agentic AI Engineer**. I design workflows where AI agents plan, build, review and ship real software, and I build the full-stack products those agents work on.
+I split the work across **Claude Code** and **Codex** agents. Each has a role in business analysis, architecture, frontend, backend or QA. A separate agent reviews the changes.
 
-- **Agentic workflows** — multi-agent teams in Claude Code and Codex with separate roles (BA, architect, frontend, backend, QA, independent reviewer), custom skills, subagents and MCP servers
-- **Agent tooling** — a Tauri/Rust desktop studio that runs and watches Claude Code and Codex sessions, and an eval harness for an AI-guided film builder
-- **Engineering base** — Java, Spring Boot, PostgreSQL/PostGIS, Elasticsearch, Kafka, RabbitMQ, Redis on the backend; React, Next.js, TypeScript and Three.js on the frontend
+<details>
+<summary>My agent tools and engineering stack</summary>
 
-### Engineering projects
+- **Workflows** — custom skills, subagents and MCP servers.
+- **Tools** — a Tauri and Rust desktop studio for running and monitoring agent sessions, plus an evaluation harness for an AI-guided film builder.
+- **Backend** — Java, Spring Boot, PostgreSQL, PostGIS, Elasticsearch, Kafka, RabbitMQ and Redis.
+- **Frontend** — TypeScript, React, Next.js and Three.js.
+- **Delivery** — Git, Docker and Vercel.
+
+</details>
+
+## Engineering projects
 
 <p align="center">
-  <a href="https://chargeops.online"><img src="assets/cards/chargeops.svg" width="99%" alt="ChargeOps — final year project"></a>
+  <a href="https://chargeops.online"><picture><source media="(max-width: 650px)" srcset="assets/cards/chargeops-small.png"><img src="assets/cards/chargeops.png" width="718" alt="ChargeOps · EV charging, spatial booking and operations in Vietnam · BSc (Hons) Computing final year project"></picture></a>
 </p>
-<p align="center">
-  <a href="https://github.com/phamthang44/internal-room-booking-system"><img src="assets/cards/roomhub.svg" width="49%" alt="RoomHub"></a>
-  <a href="https://github.com/phamthang44/Ecommerce-Coursework"><img src="assets/cards/ecommerce.svg" width="49%" alt="Ecommerce"></a>
-</p>
-
-### Products I've shipped
 
 <p align="center">
-  <a href="https://guicau.bythang.com"><img src="assets/cards/guicau.svg" width="49%" alt="Gửi Cậu"></a>
-  <a href="https://onemoretime.bythang.com"><img src="assets/cards/onemoretime.svg" width="49%" alt="One More Time"></a>
-  <a href="https://pickverge.com"><img src="assets/cards/pickverge.svg" width="49%" alt="Pickverge"></a>
-  <a href="https://www.thedelayedsignal.fun"><img src="assets/cards/delayedsignal.svg" width="49%" alt="The Delayed Signal"></a>
-  <a href="https://tamsilk.bythang.com"><img src="assets/cards/tamsilk.svg" width="49%" alt="TẰM"></a>
-  <a href="https://hienspa.bythang.com"><img src="assets/cards/hienspa.svg" width="49%" alt="Hiên"></a>
+  <a href="https://github.com/phamthang44/internal-room-booking-system"><img src="assets/cards/roomhub.png" width="364" alt="RoomHub · Internal room booking with double-booking prevention"></a>
+  <a href="https://github.com/phamthang44/Ecommerce-Coursework"><img src="assets/cards/ecommerce.png" width="364" alt="Ecommerce · A Spring Boot REST API for online stores"></a>
 </p>
 
-### Stack
+<details>
+<summary>Architecture and tech stacks</summary>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=java,spring,postgres,kafka,rabbitmq,redis,docker,ts,react,nextjs,threejs,rust,tauri,vercel,git&theme=dark" alt="Tech stack">
+- **ChargeOps** — My BSc (Hons) Computing final year project combines an Expo driver app, an owner and admin console, a marketing site, Keycloak SSO and a policy RAG assistant. Spatial booking runs on Java 21, Spring Modulith and PostGIS. The platform also uses Redis, Elasticsearch, a Kafka outbox, Dify and Grafana.
+- **RoomHub** — Java, Spring Boot, PostgreSQL, Redis, RabbitMQ and React.
+- **Ecommerce** — Java 24, Spring Boot, MySQL, Flyway, Redis, JWT and Cloudinary.
+
+</details>
+
+## Products I’ve shipped
+
+<p align="center">
+  <a href="https://guicau.bythang.com"><img src="assets/cards/guicau.png" width="364" alt="Gửi Cậu · Turn photos and notes into a shareable 3D birthday garden"></a>
+  <a href="https://onemoretime.bythang.com"><img src="assets/cards/onemoretime.png" width="364" alt="One More Time · Scroll through four seasons of memories"></a>
+</p>
+<p align="center">
+  <a href="https://pickverge.com"><img src="assets/cards/pickverge.png" width="364" alt="Pickverge · Reviews of AI and developer tools"></a>
+  <a href="https://www.thedelayedsignal.fun"><img src="assets/cards/delayedsignal.png" width="364" alt="The Delayed Signal · A Next.js frontend for an editorial blog"></a>
+</p>
+<p align="center">
+  <a href="https://tamsilk.bythang.com"><img src="assets/cards/tamsilk.png" width="364" alt="TẰM · A silk brand storefront concept"></a>
+  <a href="https://hienspa.bythang.com"><img src="assets/cards/hienspa.png" width="364" alt="Hiên · A spa website concept with a booking flow"></a>
 </p>
 
-### Stats
+<details>
+<summary>Design and implementation notes</summary>
+
+- **Gửi Cậu** — A story builder turns photos and words into a link to a 3D night garden.
+- **One More Time** — An open-source Three.js island changes with the seasons and ends with a tear-off calendar film.
+- **Pickverge** — A Next.js review site with structured data for search engines.
+- **The Delayed Signal** — A Next.js interface connected to a Supabase-backed API.
+- **TẰM** and **Hiên** — Two React concepts exploring art direction and motion for silk, and typography and booking for a spa.
+
+</details>
+
+## GitHub stats
 
 <details>
 <summary>Open the stat sheet (auto-updated daily)</summary>
