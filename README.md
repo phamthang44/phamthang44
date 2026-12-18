@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://bythang.com"><strong>bythang.com</strong></a> &nbsp; · &nbsp;
   <a href="https://linkedin.com/in/th%E1%BA%AFng-ph%E1%BA%A1m-aa6377311/">LinkedIn</a> &nbsp; · &nbsp;
-  <a href="https://x.com/BeeTwins44">X</a> &nbsp; · &nbsp;
+  <a href="https://x.com/thangphm_">X</a> &nbsp; · &nbsp;
   <a href="https://discord.gg/7SHKT5kyG">Discord</a>
 </p>
 
