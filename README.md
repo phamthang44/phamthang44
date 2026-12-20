@@ -47,6 +47,10 @@ I split the work across **Claude Code** and **Codex** agents. Each has a role in
 ## Products and concepts
 
 <p align="center">
+  <a href="https://gradino.bythang.com"><strong>Gradino</strong></a> · Press play on piano. Practice the bars where you get stuck, with a four-level ladder from anchor bass to the original score.
+</p>
+
+<p align="center">
   <a href="https://guicau.bythang.com"><picture><source media="(max-width: 650px)" srcset="assets/cards/guicau-small.webp"><img src="assets/cards/guicau.webp" width="728" alt="Gửi Cậu · A birthday film and a letter in a 3D garden"></picture></a>
 </p>
 
@@ -64,6 +68,7 @@ I split the work across **Claude Code** and **Codex** agents. Each has a role in
 <details>
 <summary>Design and implementation notes</summary>
 
+- **Gradino** — A piano practice web app that reads MusicXML, MXL and MIDI, simplifies the left hand level by level, and plays a 3D hand view. Built with TypeScript and Vite, with a Go, Postgres and Rust backend for PDF reading in development.
 - **Gửi Cậu** — A story builder turns photos and words into a link to a 3D night garden.
 - **One More Time** — An open-source Three.js island changes with the seasons and ends with a tear-off calendar film.
 - **Pickverge** — A Next.js review site with structured data for search engines.
