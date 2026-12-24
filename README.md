@@ -9,14 +9,14 @@
   <a href="https://discord.gg/7SHKT5kyG">Discord</a>
 </p>
 
-I build full-stack products and design **AI agent workflows** to plan, code, review and ship them.
-
-I split the work across **Claude Code** and **Codex** agents. Each has a role in business analysis, architecture, frontend, backend or QA. A separate agent reviews the changes.
+<p align="center">
+  <img src="assets/v2/focus-strip.svg" width="100%" alt="Core Focus: Agentic Workflows, Full-Stack Systems, Creative &amp; 3D Web">
+</p>
 
 <details>
 <summary>My agent tools and engineering stack</summary>
 
-- **Workflows** — custom skills, subagents and MCP servers.
+- **Workflows** — custom skills, subagents and MCP servers across **Claude Code** and **Codex**.
 - **Tools** — a Tauri and Rust desktop studio for running and monitoring agent sessions, plus an evaluation harness for an AI-guided film builder.
 - **Backend** — Java, Spring Boot, PostgreSQL, PostGIS, Elasticsearch, Kafka, RabbitMQ and Redis.
 - **Frontend** — TypeScript, React, Next.js and Three.js.
@@ -24,45 +24,29 @@ I split the work across **Claude Code** and **Codex** agents. Each has a role in
 
 </details>
 
-## Engineering projects
+<br>
 
 <p align="center">
-  <a href="https://chargeops.online"><picture><source media="(max-width: 650px)" srcset="assets/cards/chargeops-small.png"><img src="assets/cards/chargeops.png" width="718" alt="ChargeOps · EV charging, spatial booking and operations in Vietnam · BSc (Hons) Computing final year project"></picture></a>
+  <img src="assets/v2/section-products.svg" width="100%" alt="Products &amp; Concepts">
 </p>
 
 <p align="center">
-  <a href="https://github.com/phamthang44/internal-room-booking-system"><img src="assets/cards/roomhub.png" width="364" alt="RoomHub · Internal room booking with double-booking prevention"></a>
-  <a href="https://github.com/phamthang44/Ecommerce-Coursework"><img src="assets/cards/ecommerce.png" width="364" alt="Ecommerce · A Spring Boot REST API for online stores"></a>
-</p>
-
-<details>
-<summary>Architecture and tech stacks</summary>
-
-- **ChargeOps** — My BSc (Hons) Computing final year project combines an Expo driver app, an owner and admin console, a marketing site, Keycloak SSO and a policy RAG assistant. Spatial booking runs on Java 21, Spring Modulith and PostGIS. The platform also uses Redis, Elasticsearch, a Kafka outbox, Dify and Grafana.
-- **RoomHub** — Java, Spring Boot, PostgreSQL, Redis, RabbitMQ and React.
-- **Ecommerce** — Java 24, Spring Boot, MySQL, Flyway, Redis, JWT and Cloudinary.
-
-</details>
-
-## Products and concepts
-
-<p align="center">
-  <a href="https://gradino.bythang.com"><strong>Gradino</strong></a> · Press play on piano. Practice the bars where you get stuck, with a four-level ladder from anchor bass to the original score.
+  <a href="https://gradino.bythang.com"><img src="assets/v2/product-gradino.svg" width="100%" alt="Gradino · Piano practice web app with a four-level ladder from anchor bass to original score"></a>
 </p>
 
 <p align="center">
-  <a href="https://guicau.bythang.com"><picture><source media="(max-width: 650px)" srcset="assets/cards/guicau-small.webp"><img src="assets/cards/guicau.webp" width="728" alt="Gửi Cậu · A birthday film and a letter in a 3D garden"></picture></a>
+  <a href="https://guicau.bythang.com"><img src="assets/v2/product-guicau.svg" width="49%" alt="Gửi Cậu · A birthday film and a letter in a 3D garden"></a>
+  <a href="https://onemoretime.bythang.com"><img src="assets/v2/product-onemoretime.svg" width="49%" alt="One More Time · A 3D journey through four seasons ending with a tear-off calendar"></a>
 </p>
 
 <p align="center">
-  <a href="https://onemoretime.bythang.com"><picture><source media="(max-width: 650px)" srcset="assets/cards/onemoretime-small.webp"><img src="assets/cards/onemoretime.webp" width="728" alt="One More Time · A 3D journey through four seasons ending with a tear-off calendar"></picture></a>
+  <a href="https://pickverge.com"><img src="assets/v2/product-pickverge.svg" width="49%" alt="Pickverge · Hands-on AI tool tests, including a browser drum machine"></a>
+  <a href="https://www.thedelayedsignal.fun"><img src="assets/v2/product-delayedsignal.svg" width="49%" alt="The Delayed Signal · Project notes in English and Vietnamese, featuring Piano Postcard"></a>
 </p>
 
 <p align="center">
-  <a href="https://pickverge.com"><img src="assets/cards/pickverge.webp" width="362" alt="Pickverge · Hands-on AI tool tests, including a browser drum machine"></a>
-  <a href="https://www.thedelayedsignal.fun"><img src="assets/cards/delayedsignal.webp" width="362" alt="The Delayed Signal · Project notes in English and Vietnamese, featuring Piano Postcard"></a>
-  <a href="https://tamsilk.bythang.com"><img src="assets/cards/tamsilk.webp" width="362" alt="TẰM · Silk storefront concept showing how silk is dyed with indigo"></a>
-  <a href="https://hienspa.bythang.com"><img src="assets/cards/hienspa.webp" width="362" alt="Hiên · Spa booking concept featuring herbal treatments"></a>
+  <a href="https://tamsilk.bythang.com"><img src="assets/v2/product-tamsilk.svg" width="49%" alt="TẰM · Silk storefront concept showing how silk is dyed with indigo"></a>
+  <a href="https://hienspa.bythang.com"><img src="assets/v2/product-hienspa.svg" width="49%" alt="Hiên · Spa booking concept featuring herbal treatments"></a>
 </p>
 
 <details>
@@ -77,7 +61,35 @@ I split the work across **Claude Code** and **Codex** agents. Each has a role in
 
 </details>
 
-## GitHub stats
+<br>
+
+<p align="center">
+  <img src="assets/v2/section-engineering.svg" width="100%" alt="Engineering Projects">
+</p>
+
+<p align="center">
+  <a href="https://chargeops.online"><picture><source media="(max-width: 650px)" srcset="assets/cards/chargeops-small.png"><img src="assets/cards/chargeops.png" width="100%" alt="ChargeOps · EV charging, spatial booking and operations in Vietnam · BSc (Hons) Computing final year project"></picture></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/phamthang44/internal-room-booking-system"><img src="assets/cards/roomhub.png" width="49%" alt="RoomHub · Internal room booking with double-booking prevention"></a>
+  <a href="https://github.com/phamthang44/Ecommerce-Coursework"><img src="assets/cards/ecommerce.png" width="49%" alt="Ecommerce · A Spring Boot REST API for online stores"></a>
+</p>
+
+<details>
+<summary>Architecture and tech stacks</summary>
+
+- **ChargeOps** — My BSc (Hons) Computing final year project combines an Expo driver app, an owner and admin console, a marketing site, Keycloak SSO and a policy RAG assistant. Spatial booking runs on Java 21, Spring Modulith and PostGIS. The platform also uses Redis, Elasticsearch, a Kafka outbox, Dify and Grafana.
+- **RoomHub** — Java, Spring Boot, PostgreSQL, Redis, RabbitMQ and React.
+- **Ecommerce** — Java 24, Spring Boot, MySQL, Flyway, Redis, JWT and Cloudinary.
+
+</details>
+
+<br>
+
+<p align="center">
+  <img src="assets/v2/section-stats.svg" width="100%" alt="GitHub Stats">
+</p>
 
 <details>
 <summary>Open the stat sheet (auto-updated daily)</summary>
@@ -139,3 +151,9 @@ I split the work across **Claude Code** and **Codex** agents. Each has a role in
 <!-- AWAKEN:END -->
 
 </details>
+
+<br>
+
+<p align="center">
+  <sub>Built with craft in Vietnam · <a href="https://bythang.com">bythang.com</a></sub>
+</p>

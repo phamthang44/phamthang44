@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="490" height="206" viewBox="0 0 490 206" role="img" aria-label="One More Time — Open-source 3D island">
+  <defs>
+    <linearGradient id="omBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset="1" stop-color="#0c1f2e"/>
+    </linearGradient>
+    <linearGradient id="omAcc" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f5b971"/>
+      <stop offset="1" stop-color="#38bdf8"/>
+    </linearGradient>
+    <radialGradient id="omGlow" cx="0.88" cy="0.22" r="0.5">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="omClip"><rect width="490" height="206" rx="16"/></clipPath>
+  </defs>
+  <g clip-path="url(#omClip)">
+    <rect width="490" height="206" fill="url(#omBg)"/>
+    <rect width="490" height="206" fill="url(#omGlow)"/>
+    <rect x="0" y="0" width="490" height="3" fill="url(#omAcc)"/>
+
+    <!-- Subtle 4-season ring motif -->
+    <g transform="translate(422, 52)">
+      <path d="M0,-28 A28,28 0 0,1 28,0" fill="none" stroke="#34d399" stroke-width="4" stroke-linecap="round" opacity="0.85"/>
+      <path d="M28,0 A28,28 0 0,1 0,28" fill="none" stroke="#f5b971" stroke-width="4" stroke-linecap="round" opacity="0.85"/>
+      <path d="M0,28 A28,28 0 0,1 -28,0" fill="none" stroke="#f08a5d" stroke-width="4" stroke-linecap="round" opacity="0.85"/>
+      <path d="M-28,0 A28,28 0 0,1 0,-28" fill="none" stroke="#38bdf8" stroke-width="4" stroke-linecap="round" opacity="0.85"/>
+      <circle cx="0" cy="0" r="6" fill="#0f172a" stroke="#f8fafc" stroke-opacity="0.4" stroke-width="1"/>
+    </g>
+
+    <g transform="translate(26, 26)">
+      <rect x="0" y="0" width="96" height="20" rx="10" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8" stroke-opacity="0.5"/>
+      <text x="48" y="14" text-anchor="middle" font-family="'JetBrains Mono',Consolas,monospace" font-size="9.5" font-weight="700" fill="#7dd3fc" letter-spacing="0.8">OPEN SOURCE</text>
+      <text x="106" y="14" font-family="'JetBrains Mono',Consolas,monospace" font-size="10" fill="#94a3b8">THREE.JS</text>
+
+      <text x="0" y="54" font-family="'Segoe UI','Inter',Helvetica,Arial,sans-serif" font-size="26" font-weight="700" fill="#f8fafc" letter-spacing="-0.4">One More Time</text>
+      <text x="0" y="82" font-family="'Segoe UI','Inter',Helvetica,Arial,sans-serif" font-size="13.5" fill="#cbd5e1">A 3D island journey through four changing seasons,</text>
+      <text x="0" y="101" font-family="'Segoe UI','Inter',Helvetica,Arial,sans-serif" font-size="13.5" fill="#cbd5e1">closing with an animated tear-off calendar film.</text>
+
+      <g transform="translate(0, 122)" font-family="'JetBrains Mono',Consolas,monospace" font-size="10.5">
+        <rect x="0" y="0" width="68" height="22" rx="5" fill="#1e293b"/>
+        <text x="34" y="15" text-anchor="middle" fill="#cbd5e1">Three.js</text>
+        <rect x="76" y="0" width="76" height="22" rx="5" fill="#1e293b"/>
+        <text x="114" y="15" text-anchor="middle" fill="#cbd5e1">4 Seasons</text>
+        <rect x="160" y="0" width="62" height="22" rx="5" fill="#1e293b"/>
+        <text x="191" y="15" text-anchor="middle" fill="#cbd5e1">WebGL</text>
+      </g>
+      <text x="0" y="166" font-family="'JetBrains Mono',Consolas,monospace" font-size="11.5" font-weight="600" fill="#7dd3fc">onemoretime.bythang.com →</text>
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="489" height="205" rx="16" fill="none" stroke="#1e293b" stroke-width="1"/>
+</svg>

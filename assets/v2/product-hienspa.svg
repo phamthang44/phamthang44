@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="490" height="174" viewBox="0 0 490 174" role="img" aria-label="Hiên — Herbal spa booking concept">
+  <defs>
+    <linearGradient id="hsBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset="1" stop-color="#13211e"/>
+    </linearGradient>
+    <clipPath id="hsClip"><rect width="490" height="174" rx="14"/></clipPath>
+  </defs>
+  <g clip-path="url(#hsClip)">
+    <rect width="490" height="174" fill="url(#hsBg)"/>
+    <rect x="0" y="0" width="4" height="174" fill="#34d399"/>
+
+    <g transform="translate(26, 24)">
+      <rect x="0" y="0" width="70" height="19" rx="9.5" fill="#64748b" fill-opacity="0.22" stroke="#94a3b8" stroke-opacity="0.45"/>
+      <text x="35" y="13" text-anchor="middle" font-family="'JetBrains Mono',Consolas,monospace" font-size="9" font-weight="700" fill="#cbd5e1" letter-spacing="0.8">CONCEPT</text>
+      <text x="80" y="13" font-family="'JetBrains Mono',Consolas,monospace" font-size="10" fill="#94a3b8">TYPOGRAPHY · UX</text>
+
+      <text x="0" y="48" font-family="'Segoe UI','Inter',Helvetica,Arial,sans-serif" font-size="22" font-weight="700" fill="#f8fafc">Hiên</text>
+      <text x="0" y="74" font-family="'Segoe UI','Inter',Helvetica,Arial,sans-serif" font-size="13" fill="#cbd5e1">Spa booking concept featuring calm editorial</text>
+      <text x="0" y="92" font-family="'Segoe UI','Inter',Helvetica,Arial,sans-serif" font-size="13" fill="#cbd5e1">typography and herbal treatment flows.</text>
+
+      <g transform="translate(0, 112)" font-family="'JetBrains Mono',Consolas,monospace" font-size="10">
+        <rect x="0" y="0" width="52" height="20" rx="5" fill="#1e293b"/>
+        <text x="26" y="14" text-anchor="middle" fill="#cbd5e1">React</text>
+        <rect x="60" y="0" width="66" height="20" rx="5" fill="#1e293b"/>
+        <text x="93" y="14" text-anchor="middle" fill="#cbd5e1">Booking</text>
+      </g>
+      <text x="438" y="126" text-anchor="end" font-family="'JetBrains Mono',Consolas,monospace" font-size="11" font-weight="600" fill="#34d399">hienspa.bythang.com →</text>
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="489" height="173" rx="14" fill="none" stroke="#1e293b" stroke-width="1"/>
+</svg>
