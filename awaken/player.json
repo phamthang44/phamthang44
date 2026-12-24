@@ -2,7 +2,7 @@
   "login": "phamthang44",
   "level": 15,
   "overall": "S",
-  "overallPercentile": 0.9452323118264535,
+  "overallPercentile": 0.9452375811562445,
   "layout": "default",
   "class": {
     "name": "Blade Master",
@@ -13,9 +13,9 @@
   "stats": [
     {
       "code": "STR",
-      "value": 1480,
+      "value": 1481,
       "rank": "SS",
-      "percentile": 0.9861569178417983
+      "percentile": 0.9861724818702394
     },
     {
       "code": "AGI",
@@ -111,7 +111,7 @@
     {
       "id": "relentless",
       "tier": 2,
-      "value": 1480
+      "value": 1481
     },
     {
       "id": "unbroken",
@@ -131,7 +131,7 @@
     {
       "id": "weekend-warrior",
       "tier": 0,
-      "value": 19
+      "value": 17
     },
     {
       "id": "gate-opener",
@@ -181,17 +181,17 @@
     {
       "id": "berserker",
       "tier": 3,
-      "value": 107
+      "value": 209
     },
     {
       "id": "diligent",
       "tier": 2,
-      "value": 268
+      "value": 269
     },
     {
       "id": "daily-grinder",
       "tier": 1,
-      "value": 22
+      "value": 23
     },
     {
       "id": "perfect-week",
@@ -201,12 +201,12 @@
     {
       "id": "quest-hunter",
       "tier": 1,
-      "value": 164
+      "value": 167
     },
     {
       "id": "boss-slayer",
       "tier": 2,
-      "value": 11
+      "value": 12
     },
     {
       "id": "escape-artist",
@@ -221,6 +221,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-24",
+        "cleared": 3,
+        "total": 3
+      },
       {
         "date": "2026-12-23",
         "cleared": 2,
@@ -515,18 +520,14 @@
         "date": "2026-10-25",
         "cleared": 2,
         "total": 3
-      },
-      {
-        "date": "2026-10-24",
-        "cleared": 2,
-        "total": 3
       }
     ],
-    "perfectDays": 22,
-    "run": 0,
+    "perfectDays": 23,
+    "run": 1,
     "bestRun": 3,
-    "questsDone": 164,
+    "questsDone": 167,
     "bosses": [
+      "2026-12-21",
       "2026-12-14",
       "2026-12-07",
       "2026-11-30",
@@ -552,5 +553,5 @@
       "star"
     ]
   },
-  "syncedAt": "2026-12-23T21:53:59.257Z"
+  "syncedAt": "2026-12-24T21:57:23.146Z"
 }
