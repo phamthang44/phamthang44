@@ -48,50 +48,7 @@
       "percentile": 0.7863688755764323
     }
   ],
-  "events": [
-    {
-      "kind": "level",
-      "subject": "Level",
-      "from": "12",
-      "to": "15",
-      "at": "2026-12-18T21:05:21.655Z"
-    },
-    {
-      "kind": "overall",
-      "subject": "Overall rank",
-      "from": "A",
-      "to": "S",
-      "at": "2026-12-18T21:05:21.655Z"
-    },
-    {
-      "kind": "stat",
-      "subject": "STR",
-      "from": "S",
-      "to": "SS",
-      "at": "2026-12-18T21:05:21.655Z"
-    },
-    {
-      "kind": "stat",
-      "subject": "AGI",
-      "from": "S",
-      "to": "SS",
-      "at": "2026-12-18T21:05:21.655Z"
-    },
-    {
-      "kind": "stat",
-      "subject": "VIT",
-      "from": "S",
-      "to": "SS",
-      "at": "2026-12-18T21:05:21.655Z"
-    },
-    {
-      "kind": "achievement",
-      "subject": "relentless",
-      "from": "1",
-      "to": "2",
-      "at": "2026-12-18T21:05:21.655Z"
-    }
-  ],
+  "events": [],
   "achievements": [
     {
       "id": "pull-shark",
@@ -186,12 +143,12 @@
     {
       "id": "diligent",
       "tier": 2,
-      "value": 269
+      "value": 270
     },
     {
       "id": "daily-grinder",
       "tier": 1,
-      "value": 23
+      "value": 24
     },
     {
       "id": "perfect-week",
@@ -201,7 +158,7 @@
     {
       "id": "quest-hunter",
       "tier": 1,
-      "value": 167
+      "value": 170
     },
     {
       "id": "boss-slayer",
@@ -221,6 +178,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-25",
+        "cleared": 3,
+        "total": 3
+      },
       {
         "date": "2026-12-24",
         "cleared": 3,
@@ -515,17 +477,12 @@
         "date": "2026-10-26",
         "cleared": 3,
         "total": 3
-      },
-      {
-        "date": "2026-10-25",
-        "cleared": 2,
-        "total": 3
       }
     ],
-    "perfectDays": 23,
-    "run": 1,
+    "perfectDays": 24,
+    "run": 2,
     "bestRun": 3,
-    "questsDone": 167,
+    "questsDone": 170,
     "bosses": [
       "2026-12-21",
       "2026-12-14",
@@ -553,5 +510,5 @@
       "star"
     ]
   },
-  "syncedAt": "2026-12-24T21:57:23.146Z"
+  "syncedAt": "2026-12-25T21:55:27.094Z"
 }
