@@ -91,7 +91,7 @@
     {
       "id": "early-bird",
       "tier": 0,
-      "value": 10
+      "value": 9
     },
     {
       "id": "weekend-warrior",
@@ -166,12 +166,12 @@
     {
       "id": "quest-hunter",
       "tier": 1,
-      "value": 181
+      "value": 183
     },
     {
       "id": "boss-slayer",
       "tier": 2,
-      "value": 12
+      "value": 13
     },
     {
       "id": "escape-artist",
@@ -186,6 +186,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-31",
+        "cleared": 2,
+        "total": 3
+      },
       {
         "date": "2026-12-30",
         "cleared": 2,
@@ -480,18 +485,14 @@
         "date": "2026-11-01",
         "cleared": 1,
         "total": 3
-      },
-      {
-        "date": "2026-10-31",
-        "cleared": 3,
-        "total": 3
       }
     ],
     "perfectDays": 25,
     "run": 0,
     "bestRun": 3,
-    "questsDone": 181,
+    "questsDone": 183,
     "bosses": [
+      "2026-12-28",
       "2026-12-21",
       "2026-12-14",
       "2026-12-07",
@@ -518,5 +519,5 @@
       "star"
     ]
   },
-  "syncedAt": "2026-12-30T23:40:00.956Z"
+  "syncedAt": "2026-12-31T22:37:32.767Z"
 }
